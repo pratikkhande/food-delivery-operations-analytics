@@ -1,0 +1,27 @@
+DATASET MODIFICATION NOTICE
+
+Original Dataset: Food Delivery Time Prediction Dataset
+Original Author: Dharmendra Pandit
+Source: Kaggle
+License: Apache License 2.0
+
+Original Dataset URL:
+https://www.kaggle.com/datasets/dharmendrapandit12/food-delivery-time-prediction-dataset
+
+Modified By: Pratik Khande
+Modified File: food_delivery_cleaned.csv
+
+Modifications Performed:
+- Data validation and cleaning
+- Data consistency verification
+- Feature engineering
+- Creation of eight additional analytical features
+- Distance-based delivery target classification
+- Delivery status and delay calculations
+
+The modified dataset was prepared for educational,
+analytical and portfolio purposes.
+
+The original dataset is available in the 01_Raw_Data
+directory. The applicable dataset license is included
+in DATASET_LICENSE.txt at the repository root.
